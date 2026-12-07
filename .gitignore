@@ -1,0 +1,7 @@
+# Simulation executables
+*_check
+*_sim
+
+# Waveform files
+*.vcd
+*.fst
